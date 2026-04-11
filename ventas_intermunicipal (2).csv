@@ -1,0 +1,101 @@
+id_venta,fecha,ciudad,origen,destino,cliente,documento,valor_pasaje,metodo_pago
+1,2024-02-11,Cartagena,Cartagena,Santa Marta,Luis Gomez,12828723,98659,Transferencia
+2,2024-08-02,Barranquilla,Barranquilla,Santa Marta,Carlos Ruiz,60944541,94397,Transferencia
+3,2024-12-20,Cartagena,Cartagena,Barranquilla,Carlos Ruiz,99445465,72936,Transferencia
+4,2024-07-16,Cartagena,Cartagena,Santa Marta,Carlos Ruiz,69219155,34806,Tarjeta
+5,2024-10-20,Barranquilla,Barranquilla,Cartagena,Ana Torres,13635377,27447,Efectivo
+6,2024-05-19,Barranquilla,Barranquilla,Cartagena,Carlos Ruiz,47871760,57416,Efectivo
+7,2024-08-30,Soledad,Soledad,Santa Marta,Maria Lopez,61116144,43231,Transferencia
+8,2024-11-11,Cartagena,Cartagena,Soledad,Luis Gomez,81046224,113827,Efectivo
+9,2024-06-10,Santa Marta,Santa Marta,Cartagena,Maria Lopez,77300017,108585,Tarjeta
+10,2024-02-13,Santa Marta,Santa Marta,Cartagena,Maria Lopez,71497443,103782,Transferencia
+11,2024-07-25,Santa Marta,Santa Marta,Soledad,Maria Lopez,57650198,128279,Tarjeta
+12,2024-01-05,Santa Marta,Santa Marta,Barranquilla,Juan Perez,73428133,120668,Transferencia
+13,2024-10-17,Barranquilla,Barranquilla,Santa Marta,Luis Gomez,83978559,36140,Efectivo
+14,2024-05-08,Santa Marta,Santa Marta,Cartagena,Ana Torres,43119626,69903,Transferencia
+15,2024-10-06,Santa Marta,Santa Marta,Cartagena,Carlos Ruiz,86895525,147638,Transferencia
+16,2024-12-17,Soledad,Soledad,Santa Marta,Carlos Ruiz,69204591,69012,Tarjeta
+17,2024-01-12,Barranquilla,Barranquilla,Soledad,Ana Torres,41685419,78649,Tarjeta
+18,2024-11-28,Santa Marta,Santa Marta,Cartagena,Juan Perez,30333328,110215,Transferencia
+19,2024-10-02,Santa Marta,Santa Marta,Soledad,Ana Torres,99338141,123432,Tarjeta
+20,2024-02-25,Soledad,Soledad,Barranquilla,Ana Torres,33092401,101560,Tarjeta
+21,2024-05-13,Santa Marta,Santa Marta,Barranquilla,Juan Perez,83802421,125627,Transferencia
+22,2024-08-18,Soledad,Soledad,Barranquilla,Juan Perez,82600705,32033,Efectivo
+23,2024-07-11,Cartagena,Cartagena,Barranquilla,Carlos Ruiz,29166602,42145,Efectivo
+24,2024-08-15,Barranquilla,Barranquilla,Soledad,Ana Torres,70146746,84633,Efectivo
+25,2024-06-02,Soledad,Soledad,Santa Marta,Juan Perez,32114470,97763,Efectivo
+26,2024-09-27,Barranquilla,Barranquilla,Soledad,Maria Lopez,45455917,125425,Efectivo
+27,2024-01-26,Santa Marta,Santa Marta,Barranquilla,Carlos Ruiz,46009768,98658,Transferencia
+28,2024-04-30,Santa Marta,Santa Marta,Barranquilla,Maria Lopez,28144788,45032,Transferencia
+29,2024-03-15,Soledad,Soledad,Santa Marta,Carlos Ruiz,96204707,145036,Efectivo
+30,2024-10-31,Soledad,Soledad,Santa Marta,Maria Lopez,34284513,40936,Efectivo
+31,2024-07-25,Santa Marta,Santa Marta,Soledad,Luis Gomez,16918523,127040,Transferencia
+32,2024-08-26,Cartagena,Cartagena,Barranquilla,Luis Gomez,49895000,108782,Transferencia
+33,2024-01-29,Cartagena,Cartagena,Barranquilla,Ana Torres,20363129,108506,Tarjeta
+34,2024-08-04,Soledad,Soledad,Cartagena,Luis Gomez,37357424,57652,Transferencia
+35,2024-01-23,Soledad,Soledad,Santa Marta,Luis Gomez,20550448,63874,Efectivo
+36,2024-01-06,Santa Marta,Santa Marta,Barranquilla,Juan Perez,30317328,127489,Efectivo
+37,2024-11-24,Santa Marta,Santa Marta,Soledad,Maria Lopez,43887533,74660,Transferencia
+38,2024-01-17,Cartagena,Cartagena,Barranquilla,Carlos Ruiz,47124608,111566,Efectivo
+39,2024-04-13,Cartagena,Cartagena,Soledad,Carlos Ruiz,44392469,98838,Efectivo
+40,2024-01-09,Barranquilla,Barranquilla,Santa Marta,Carlos Ruiz,64139440,112542,Efectivo
+41,2024-01-24,Santa Marta,Santa Marta,Soledad,Juan Perez,84692493,49712,Transferencia
+42,2024-08-22,Soledad,Soledad,Santa Marta,Maria Lopez,35615677,24543,Transferencia
+43,2024-03-03,Cartagena,Cartagena,Barranquilla,Ana Torres,73623708,69364,Tarjeta
+44,2024-08-11,Soledad,Soledad,Santa Marta,Carlos Ruiz,46002262,117338,Efectivo
+45,2024-04-10,Barranquilla,Barranquilla,Santa Marta,Carlos Ruiz,62113494,130556,Efectivo
+46,2024-05-29,Barranquilla,Barranquilla,Cartagena,Ana Torres,86106378,143499,Transferencia
+47,2024-02-16,Barranquilla,Barranquilla,Soledad,Juan Perez,64545311,53782,Tarjeta
+48,2024-10-28,Soledad,Soledad,Barranquilla,Maria Lopez,94865860,83565,Transferencia
+49,2024-07-09,Cartagena,Cartagena,Santa Marta,Juan Perez,11834150,144463,Tarjeta
+50,2024-06-07,Cartagena,Cartagena,Barranquilla,Luis Gomez,10625947,35135,Tarjeta
+51,2024-10-18,Soledad,Soledad,Barranquilla,Juan Perez,27813955,35012,Efectivo
+52,2024-11-22,Soledad,Soledad,Cartagena,Juan Perez,40443756,30430,Transferencia
+53,2024-01-10,Cartagena,Cartagena,Santa Marta,Luis Gomez,23880639,144262,Tarjeta
+54,2024-10-08,Soledad,Soledad,Cartagena,Juan Perez,94377571,136533,Transferencia
+55,2024-11-05,Cartagena,Cartagena,Barranquilla,Luis Gomez,80152787,98816,Transferencia
+56,2024-09-02,Barranquilla,Barranquilla,Santa Marta,Ana Torres,48042618,107434,Transferencia
+57,2024-05-24,Cartagena,Cartagena,Barranquilla,Juan Perez,72418523,62118,Transferencia
+58,2024-09-04,Santa Marta,Santa Marta,Cartagena,Carlos Ruiz,54172183,141197,Transferencia
+59,2024-08-12,Santa Marta,Santa Marta,Barranquilla,Luis Gomez,56967583,84966,Tarjeta
+60,2024-09-09,Cartagena,Cartagena,Barranquilla,Juan Perez,65414479,64905,Transferencia
+61,2024-11-06,Cartagena,Cartagena,Barranquilla,Juan Perez,24971938,126811,Tarjeta
+62,2024-05-01,Cartagena,Cartagena,Santa Marta,Luis Gomez,48042994,58687,Efectivo
+63,2024-06-27,Cartagena,Cartagena,Santa Marta,Juan Perez,11648066,107619,Transferencia
+64,2024-08-29,Soledad,Soledad,Barranquilla,Juan Perez,79328877,104771,Transferencia
+65,2024-09-06,Cartagena,Cartagena,Barranquilla,Maria Lopez,25907660,69653,Transferencia
+66,2024-07-14,Barranquilla,Barranquilla,Soledad,Maria Lopez,95753199,54242,Efectivo
+67,2024-04-22,Soledad,Soledad,Cartagena,Ana Torres,24332550,136324,Transferencia
+68,2024-12-17,Santa Marta,Santa Marta,Soledad,Carlos Ruiz,45139862,104372,Efectivo
+69,2024-11-01,Santa Marta,Santa Marta,Cartagena,Juan Perez,54687112,111136,Transferencia
+70,2024-12-20,Cartagena,Cartagena,Soledad,Luis Gomez,25496935,106640,Efectivo
+71,2024-07-10,Soledad,Soledad,Santa Marta,Maria Lopez,39282949,71131,Efectivo
+72,2024-03-14,Cartagena,Cartagena,Soledad,Juan Perez,33420774,61149,Transferencia
+73,2024-05-30,Cartagena,Cartagena,Barranquilla,Luis Gomez,99653872,24052,Transferencia
+74,2024-04-20,Soledad,Soledad,Barranquilla,Juan Perez,46826937,73543,Efectivo
+75,2024-12-22,Cartagena,Cartagena,Barranquilla,Luis Gomez,77764289,51206,Efectivo
+76,2024-03-17,Soledad,Soledad,Barranquilla,Carlos Ruiz,63027834,52317,Transferencia
+77,2024-12-04,Soledad,Soledad,Cartagena,Luis Gomez,45734500,130316,Tarjeta
+78,2024-04-23,Cartagena,Cartagena,Soledad,Carlos Ruiz,52216866,120087,Efectivo
+79,2024-09-14,Barranquilla,Barranquilla,Cartagena,Ana Torres,40717781,82222,Efectivo
+80,2024-08-24,Soledad,Soledad,Barranquilla,Luis Gomez,39746213,59259,Transferencia
+81,2024-05-29,Cartagena,Cartagena,Santa Marta,Luis Gomez,68978221,38280,Efectivo
+82,2024-04-23,Barranquilla,Barranquilla,Cartagena,Maria Lopez,15761918,135862,Transferencia
+83,2024-04-16,Santa Marta,Santa Marta,Barranquilla,Ana Torres,57273664,124210,Tarjeta
+84,2024-08-03,Soledad,Soledad,Santa Marta,Juan Perez,47749404,125332,Efectivo
+85,2024-08-03,Cartagena,Cartagena,Soledad,Carlos Ruiz,96461125,26305,Efectivo
+86,2024-07-20,Soledad,Soledad,Barranquilla,Maria Lopez,50451491,108257,Transferencia
+87,2024-11-08,Barranquilla,Barranquilla,Santa Marta,Luis Gomez,93444375,89073,Tarjeta
+88,2024-12-18,Santa Marta,Santa Marta,Soledad,Juan Perez,51422426,142505,Efectivo
+89,2024-09-28,Cartagena,Cartagena,Soledad,Maria Lopez,83146404,93721,Transferencia
+90,2024-02-24,Santa Marta,Santa Marta,Cartagena,Juan Perez,34295232,34463,Transferencia
+91,2024-12-31,Soledad,Soledad,Cartagena,Ana Torres,13352774,95114,Tarjeta
+92,2024-01-22,Santa Marta,Santa Marta,Barranquilla,Carlos Ruiz,93558937,42031,Tarjeta
+93,2024-06-21,Soledad,Soledad,Barranquilla,Luis Gomez,54325365,64356,Tarjeta
+94,2024-09-26,Barranquilla,Barranquilla,Soledad,Ana Torres,94494286,79492,Transferencia
+95,2024-10-29,Soledad,Soledad,Santa Marta,Maria Lopez,97438774,41129,Tarjeta
+96,2024-07-29,Barranquilla,Barranquilla,Cartagena,Maria Lopez,19527129,44571,Efectivo
+97,2024-12-17,Soledad,Soledad,Barranquilla,Maria Lopez,66616771,69203,Tarjeta
+98,2024-01-06,Barranquilla,Barranquilla,Soledad,Carlos Ruiz,24118271,56649,Efectivo
+99,2024-10-25,Cartagena,Cartagena,Barranquilla,Luis Gomez,23692903,148489,Transferencia
+100,2024-10-24,Cartagena,Cartagena,Soledad,Luis Gomez,70663667,102922,Transferencia
